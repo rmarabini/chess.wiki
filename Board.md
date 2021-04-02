@@ -3,7 +3,7 @@ to hold the electronics (leds, switches and diodes) in place.
 
 ![Board](Images/chess_board.png)
 
-The board has been 3D printed, you may retrieve the original Open scad files as well as the stl files from thingiverse.com (https://www.thingiverse.com/thing:4814486)
+The board has been 3D printed, you may retrieve the original Open scad files as well as the stl files from thingiverse.com (https://www.thingiverse.com/thing:4814486). In order to print the board it has been divided in 16 pieces similar to the following one
 
-
+![Board](Images/board_detail.png)
 
