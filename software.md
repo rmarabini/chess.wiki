@@ -45,8 +45,14 @@ This shows that you have two devices connected to the Raspberry PI I2C bus with 
 Download the code in this repository and test you chess board.
 
 ### Tests
-The code is written in python3 and uses the modules listed here [here](here)
+The code is written in python3 the command ```pip3 freeze``` returns the following [modules](here). The tester file allows you to execute the following tests, run it with the command ```python3 ./tester.py test_name```:
 
-
-The following tests are available
-
+* led1: switches each led on and off one by one
+* led2: switches on the led one by one and does not switch them off 
+* led3: switches all leds on
+* reed1: shows squares with a piece on
+* reed2: detects modification of the board (piece moved)
+* both1: led on wherever there is a piece, leds are dinamically updated
+* both2: if there is a movement, you get the origin and target square
+* chessw: plays chess as white 
+* chessb: plays chess as black
