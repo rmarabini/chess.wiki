@@ -11,7 +11,7 @@ In this subsection is described how to attach the leds, reed switches and diodes
 ![Board detail](Images/board_detail.png)
 
 ### wiring diagram
-![Board detail](Images/Esquema.jpg)
+![Board detail](Images/Esquema_V2.jpg)
 
 ### from and back views of the board showing the electronics
 ![Board detail](Images/board_front.jpg)
