@@ -1,6 +1,6 @@
 The Raspberry PI drives the other bits using an I2C bus, so there are only 4 wires to connect to the PI. In this design the reed switch grid is a 8 x 8 matrix which can be controlled by one MCP23017 and the LED driver controls the 8×8 LEDs.
 
-I am assuming that you know how to set up a Pi with the Raspian operating system. As part of the Raspberry Pi configuration make sure you enable I2C in rasp-config.
+I am assuming that you know how to set up a Pi with the Raspian operating system. As part of the Raspberry Pi configuration make sure you enable I2C in ```rasp-config```.
 
 Test you have I2c configured by typing:
 
@@ -40,4 +40,13 @@ You should get:
 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
 70: 70 -- -- -- -- -- -- --
 ```
-This shows that you have two devices connected to the Raspberry PI I2C bus with address 21 (MCP23017) and 70 (HT16K3)
+This shows that you have two devices connected to the Raspberry PI I2C bus with address 21 (MCP23017) and 70 (HT16K3).
+
+Download the code in this repository and test you chess board.
+
+### Tests
+The code is written in python3 and uses the modules listed here [here](here)
+
+
+The following tests are available
+
