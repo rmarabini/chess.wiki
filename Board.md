@@ -7,3 +7,5 @@ The board has been 3D printed, you may retrieve the original Open scad files as 
 
 ![Board detail](Images/board_detail.png)
 
+In order to produce the board download the files xx.chess_4x4_xx_xx.stl and square.stl from thingiverse and print them. The original open scad files are available in case you want to modify/improve the design.
+
