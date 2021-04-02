@@ -22,7 +22,6 @@ and you should see:
 
 Which shows its working, but nothing is connected.
 
-```
 Once you are sure the connections are right, boot up the PI, 
 and retype:
 
