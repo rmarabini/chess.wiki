@@ -1,4 +1,4 @@
-##Board
+## Board
 
 The board is not only the 8x8 set of squares in with the chess pieces are placed but helps
 to hold the electronics (leds, switches and diodes) in place.
