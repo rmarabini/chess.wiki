@@ -15,5 +15,5 @@ In order to produce the board download the files xx.chess_4x4_xx_xx.stl and squa
 
 I bought the pieces (see https://www.amazon.es/gp/product/B0060768GM/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1) and modified the bottom in such a way that two  6mm x 3mm Neodymium magnets could be added to the base. For each piece I removed the bottom plastic cap and replaced it by a new one created by printing the files magnet_p.stl (for pawns) or magnet_b.stl (for any other piece) respectively. Two magnets where added to each cap.
 
-![Piece Bottom](Images/piece_bottom.jpg)
+![Piece Bottom](Images/piece_bottom.jpg | width=256)
 
