@@ -24,6 +24,6 @@ This site describes a fully working chess computer that recognizes piece positio
 
 I have divided the project in three parts:
 
-* [Board](board)
+* [Board and Pieces](board)
 * [Hardware](hardware)
 * [Software](software)
