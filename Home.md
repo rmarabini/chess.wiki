@@ -2,10 +2,22 @@
 
 
 
-This site describes a fully working chess computer that recognizes piece positions using reed switches and signals its move using a LED on each square. This is not a DIY instructable page but a set of helpful suggestions. The initial idea was to implement a chess board as the one described at http://chess.fortherapy.co.uk/home/ but soon 
+This site describes a fully working chess computer that recognizes piece positions using reed switches and signals its move using a LED on each square. One of the players is a human been and the other a computer. This is not a DIY instructable page but a set of helpful suggestions. The initial idea was to implement a chess board as the one described at http://chess.fortherapy.co.uk/home/ but soon I realize that my skills where better suited for other approach. The board in printed in a 3D printer and the software is written in python. Follows a video of an actual game, human is white while computer is black.
 
-The next few pages explain how it works, I have divided the project in three parts:
 
-* [board](board)
-* hardware
-* software
+## The parts list is:
+* Raspberry Pi (I used 3B)
+* 64 5mm leds (https://www.amazon.es/gp/product/B00NQ7783G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+* 64 Reed switchs (https://www.amazon.es/QitinDasen-Interruptor-Leng%C3%BCetade-Magn%C3%A9ticas-Normalmente/dp/B07ZD4JF76/ref=sr_1_10?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1NFEUKTM08T4T&dchild=1&keywords=reed+switch&qid=1617352659&sprefix=reed+switch%2Caps%2C174&sr=8-10)
+* 64 6mm x 3mm Neodymium magnets (https://www.amazon.es/gp/product/B07D33PG7Y/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+* 64 IN4148 diodes (https://www.amazon.es/gp/product/B07ZCVQ6KJ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
+* MCP23017
+* Adafruit HT16K33 16×8 LED Matrix Driver
+
+## Instructions
+
+I have divided the project in three parts:
+
+* [Board](board)
+* [Hardware](hardware)
+* [Software](software)
