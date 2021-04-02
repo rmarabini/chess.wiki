@@ -1,3 +1,4 @@
+```
 Adafruit-Blinka==6.1.0
 adafruit-circuitpython-busdevice==5.0.4
 adafruit-circuitpython-mcp230xx==2.4.3
@@ -109,3 +110,4 @@ urllib3==1.24.1
 webencodings==0.5.1
 Werkzeug==0.14.1
 wrapt==1.10.11
+```
