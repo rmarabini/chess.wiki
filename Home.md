@@ -4,7 +4,7 @@
 
 This site describes a fully working chess computer that recognizes piece positions using reed switches and signals its move using a LED on each square. One of the players is a human been and the other a computer. This is not a DIY instructable page but a set of helpful suggestions. The initial idea was to implement a chess board as the one described at http://chess.fortherapy.co.uk/home/ but soon I realize that my skills where better suited for other approach. The board in printed in a 3D printer and the software is written in python. Follows a video of an actual game, human is white while computer is black.
 
-
+[video](Videos/chess.mp4)
 
 ## The parts list is:
 * Raspberry Pi (I used 3B)
