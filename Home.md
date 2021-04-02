@@ -13,6 +13,9 @@ This site describes a fully working chess computer that recognizes piece positio
 * 64 IN4148 diodes (https://www.amazon.es/gp/product/B07ZCVQ6KJ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 * MCP23017
 * Adafruit HT16K33 16×8 LED Matrix Driver
+* Lost of cable (https://www.amazon.es/gp/product/B001IRVDV4/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+* Chess pieces (https://www.amazon.es/gp/product/B0060768GM/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
+* About 1kg of PLA  3D-Filament (white and black)
 
 ## Instructions
 
