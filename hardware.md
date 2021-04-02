@@ -35,6 +35,6 @@ The matrix of leds and the matrix of switches are controlled with a HT16K33 and 
 ### wiring
  ![Wiring](Images/controler.png)
 ### pcb view
- ![Wiring](Images/pcb.jpg)
+ ![Wiring](Images/pcb_v2.jpg)
 
 
