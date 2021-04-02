@@ -33,6 +33,6 @@ The matrix of leds and the matrix of switches are controlled with a HT16K33 and 
 ### HT16K33 pinout
  ![MCP23017](Images/ledmatrix.jpg)
 ### wiring
- ![MCP23017](Images/controler.jpg)
+ ![Wiring](Images/controler.png)
 
 
