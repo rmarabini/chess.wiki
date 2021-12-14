@@ -10,7 +10,7 @@ In this subsection is described how to attach the leds, reed switches and diodes
 
 ![Board detail](Images/board_detail.png)
 
-### wiring diagram
+### wiring diagram (led and reed diode cathodes should be independent)
 ![Board detail](Images/Esquema_V2.jpg)
 
 ### from and back views of the board showing the electronics
